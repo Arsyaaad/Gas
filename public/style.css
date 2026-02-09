@@ -1,0 +1,99 @@
+body {
+    margin:0;
+    font-family:Arial, sans-serif;
+    background: #d6eff4;
+}
+
+
+.navbar {
+    background:#212121;
+    margin:0;
+    padding:20px 30px;
+}
+.logo{
+    font-size:14pt;
+    font-weight:bold;
+    text-decoration: none;
+    color: white;
+}
+.container {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.tombol {
+    display: none;
+    color:white;
+    font-size:14pt;
+}
+.tombol:hover{
+    cursor: pointer;
+}
+.menu {
+    display: flex;
+    margin:0;
+    list-style: none;
+    padding:0;
+}
+.menu li {
+    padding-left:0;
+    margin-right: 10px;
+}
+.menu li a {
+    padding:10px;
+    color:white;
+    text-decoration:none;
+    display:inline-block;
+}
+
+h1{
+    padding-left:30px;
+    font-family:'Times New Roman';
+}
+p {
+    justify-content:space-between;
+    font-family: 'Times New Roman';
+    text-align: justify;
+    padding-left: 30px;
+    padding-right: 70px;
+}
+.hh{
+    text-align: center;
+    padding-top: 90px;
+    
+}
+/* Styling untuk mengontrol dropdown dengan checkbox */
+.navbar .menu li {
+    position: relative;
+}
+
+.dropdown-checkbox {
+    display: none;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    background-color: #f7f3f3;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+    right: 0;
+    top: 100%;
+    min-width: 60px;
+}
+
+.dropdown-checkbox:checked + .dropdown-toggle + .dropdown-menu {
+    display: block;
+}
+
+.dropdown-toggle {
+    cursor: pointer;
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+
+
+
